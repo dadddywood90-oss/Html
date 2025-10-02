@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koch Trucking Co</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Basic fallback CSS if Tailwind is unavailable */
+    body { font-family: Arial, sans-serif; background: #f9fafb; margin: 0; color: #111; }
+    header, footer { background: #fff; border-bottom: 1px solid #ddd; padding: 1rem; }
+    h1, h2, h3, h4 { margin: 0.5rem 0; }
+    a { color: #1f2937; text-decoration: none; }
+    .btn { display: inline-block; padding: 0.5rem 1rem; background: #1f2937; color: #fff; border-radius: 6px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-gradient-to-br from-gray-700 to-gray-500 rounded-lg flex items-center justify-center text-white font-bold">KT</div>
+        <div>
+          <h1 class="text-lg font-semibold">Koch Trucking Co</h1>
+          <p class="text-xs text-gray-500">Family owned • Driver focused</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#services">Services</a>
+        <a href="#culture">Culture</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact" class="btn">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h2 class="text-4xl font-extrabold">Reliable hauling. Trusted team.</h2>
+      <p class="mt-4 text-lg text-gray-600">Koch Trucking Co specializes in dedicated, regional, and flatbed transportation with modern equipment and a people-first culture.</p>
+      <div class="mt-6 flex gap-4">
+        <a href="#careers" class="btn">Drive With Us</a>
+        <a href="#services" class="px-5 py-3 border border-gray-300 rounded-md">Our Services</a>
+      </div>
+    </div>
+    <div class="hidden md:block">
+      <div class="w-full h-80 bg-gradient-to-tr from-gray-200 to-gray-100 rounded-lg flex items-center justify-center border border-dashed border-gray-300">
+        [Truck Image Placeholder]
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-7xl mx-auto px-6 py-12">
+    <h3 class="text-2xl font-bold">Our Services</h3>
+    <p class="mt-2 text-gray-600">Flexible service lines tailored to customer needs.</p>
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+      <div class="card"><h4 class="font-semibold">Dedicated</h4><p>Consistent lanes, predictable home time.</p></div>
+      <div class="card"><h4 class="font-semibold">Super-Regional</h4><p>Longer runs with structured schedules.</p></div>
+      <div class="card"><h4 class="font-semibold">Flatbed & Specialized</h4><p>Secure equipment for challenging freight.</p></div>
+    </div>
+  </section>
+
+  <!-- Culture -->
+  <section id="culture" class="bg-white border-t py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-2xl font-bold">Koch Culture</h3>
+      <p class="mt-2 text-gray-600">People-first programs and driver recognition.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-6">
+        <div class="card"><h4>Driver Mentorship</h4><p>New drivers paired with experienced mentors.</p></div>
+        <div class="card"><h4>Recognition & Events</h4><p>Awards, appreciation weeks, and banquets.</p></div>
+        <div class="card"><h4>Family Support</h4><p>Flexible scheduling and support services.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Careers -->
+  <section id="careers" class="bg-gray-50 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-2xl font-bold">Careers</h3>
+      <p class="mt-2 text-gray-600">Competitive pay and home time that respects your life.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-6">
+        <div class="card"><h4>Regional CDL-A Driver</h4><p>Avg. 2,400 mi/wk • Predictable routes</p></div>
+        <div class="card"><h4>Dedicated Account Driver</h4><p>Avg. 2,600 mi/wk • Assigned equipment</p></div>
+        <div class="card"><h4>Flatbed Specialist</h4><p>Tarping pay • Specialized freight</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="bg-white border-t py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="font-semibold">Koch Trucking Co</h4>
+        <p class="text-sm text-gray-600">Family-owned. Driver-first. Serving North America.</p>
+      </div>
+      <div>
+        <h5 class="font-semibold">Contact</h5>
+        <p class="text-sm text-gray-600">
+          Phone: (555) 555-0123<br/>
+          123 Logistics Way, Anytown, USA<br/>
+          Email: <a href="mailto:Leo.williams@kochcompanies.com" class="text-blue-600 underline">Leo.williams@kochcompanies.com</a>
+        </p>
+      </div>
+      <div>
+        <h5 class="font-semibold">Quick Links</h5>
+        <ul class="text-sm text-gray-600">
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#culture">Culture</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-xs text-gray-500 text-center mt-8">© 2025 Koch Trucking Co. All rights reserved.</div>
+  </footer>
+</body>
+</html>
